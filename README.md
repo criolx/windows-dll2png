@@ -1,23 +1,19 @@
-# 🖼️ windows-dll2png
+# 🖼️ windows-dll2png (AIO Edition)
 
-Utilitário portátil e 100% nativo em **`.cmd`** com menu interativo para extrair ícones de arquivos **`.dll`** e **`.exe`** do Windows, convertendo-os para **`.png` com fundo transparente** sem instalar programas de terceiros.
+Utilitário portátil e 100% nativo em **`.cmd`** para extrair ícones de DLLs do Windows e convertê-los em **`.png` com fundo transparente**.
 
 ## ✨ Recursos
 
-- **Menu Interativo (AIO):** Navegação rápida por teclas numéricas no terminal.
-- **Zero Dependências:** Usa comandos nativos do Windows e a API `ExtractIconEx`.
-- **Opções de Extração:**
-  - `[1]` **Pacote Completo:** `shell32.dll`, `pifmgr.dll`, `moricons.dll` e `imageres.dll`.
-  - `[2]` a `[5]` Bibliotecas específicas de ícones do sistema (clássicos, retrô, MS-DOS e modernos).
-  - `[6]` **Arquivo Personalizado:** Escolha qualquer `.dll` ou `.exe` do PC.
-- **Organização Automática:** Cria a pasta `Icones_Windows_PNG` na Área de Trabalho com subpastas organizadas.
+- **Menu Interativo (AIO):** Navegação por teclas no terminal.
+- **Zero Dependências:** Usa comandos nativos do Windows.
+- **Opções de Extração:** Suporte para pacotes completos (`shell32.dll`, `pifmgr.dll`, `moricons.dll`, `imageres.dll`) e atalho para abrir a pasta de saída.
+- **Organização Automática:** Salva os arquivos na Área de Trabalho (`Icones_Windows_PNG`).
 
 ## 🚀 Como usar
 
-1. Baixe o arquivo **`dll2png.cmd`**.
-2. Dê um **duplo clique** no arquivo.
-3. Escolha a opção no menu (`1` a `7`) e aguarde.
+1. Execute o arquivo **`dll2png-aio.cmd`**.
+2. Selecione a opção desejada (`1` a `6`).
 
 ## ⚖️ Aviso Legal & Licença
 
-O script apenas lê os ícones locais já presentes no seu Windows (propriedade da Microsoft). Não redistribua comercialmente. Distribuído sob a licença **MIT**.
+Os ícones são propriedade da Microsoft e extraídos localmente do seu sistema. Distribuído sob a licença **MIT**.
