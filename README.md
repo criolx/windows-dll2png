@@ -1,4 +1,4 @@
-# 🖼️ windows-dll2png (AIO Edition)
+# 🖼️ windows-dll2png
 
 Utilitário portátil e 100% nativo em **`.cmd`** com menu interativo para extrair ícones de arquivos **`.dll`** e **`.exe`** do Windows, convertendo-os para **`.png` com fundo transparente** sem instalar programas de terceiros.
 
@@ -14,7 +14,7 @@ Utilitário portátil e 100% nativo em **`.cmd`** com menu interativo para extra
 
 ## 🚀 Como usar
 
-1. Baixe o arquivo **`dll2png-aio.cmd`**.
+1. Baixe o arquivo **`dll2png.cmd`**.
 2. Dê um **duplo clique** no arquivo.
 3. Escolha a opção no menu (`1` a `7`) e aguarde.
 
